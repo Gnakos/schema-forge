@@ -1,0 +1,22 @@
+[project]
+name = "schema-forge"
+version = "0.6.0"
+description = "Build schema.org JSON-LD from YAML, with sanity checks for the mistakes humans actually make"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["schema.org", "json-ld", "seo", "structured-data"]
+dependencies = ["PyYAML>=6.0"]
+
+[project.scripts]
+schema-forge = "schema_forge.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
