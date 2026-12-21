@@ -1,0 +1,30 @@
+# Several nodes in one file end up in a single @graph, which is what you want
+# when one page needs a business, a breadcrumb trail and an FAQ.
+schemas:
+  - type: breadcrumbs
+    trail:
+      - name: Home
+        url: https://example.com/
+      - name: Cars
+        url: https://example.com/cars/
+      - name: Fiat Panda
+        url: https://example.com/cars/fiat-panda/
+
+  - type: product
+    name: Fiat Panda 1.2
+    description: Economy hatchback, manual, air conditioning, 5 doors.
+    image: https://example.com/img/panda.jpg
+    sku: PANDA-12
+    brand: Fiat
+    offer:
+      price: 35
+      currency: EUR
+      availability: InStock
+      url: https://example.com/cars/fiat-panda/
+
+  - type: faq
+    questions:
+      - q: Is the car delivered to the airport?
+        a: Yes, delivery to the airport and the port is included in every rental at no extra cost.
+      - q: What is the minimum rental period?
+        a: Two days in high season, one day from October to April.

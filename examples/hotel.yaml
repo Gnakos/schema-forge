@@ -1,0 +1,35 @@
+type: hotel
+name: Villa Verdemar
+description: Four-bedroom villa above the bay, with a private pool and sea views.
+url: https://example.com/
+image: https://example.com/img/villa.jpg
+phone: "+44 20 7946 0100"
+email: stay@example.com
+price_range: "€€€"
+stars: 4
+rooms: 4
+checkin: "15:00"
+checkout: "11:00"
+pets_allowed: false
+
+address:
+  street: Harbour Road 12
+  city: Porto Verde
+  region: Westshire
+  postcode: PV1 2AB
+  country: GB
+  lat: 51.5010
+  lon: -0.1420
+
+amenities:
+  - Private pool
+  - Air conditioning
+  - Free parking
+  - Wi-Fi
+
+hours:
+  mon-sun: "08:00-22:00"
+
+same_as:
+  - https://www.instagram.com/example
+  - https://www.facebook.com/example
